@@ -1,0 +1,320 @@
+{
+  "main": {
+    "id": "b9290e3a59cebab0",
+    "type": "split",
+    "children": [
+      {
+        "id": "e5fba8409a30decc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "513b19be318de90d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Estructuras de datos/Guía Rápida de Estructuras de Datos para Proyectos Reales.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Guía Rápida de Estructuras de Datos para Proyectos Reales"
+            }
+          },
+          {
+            "id": "640c9913b7f066ae",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Patrones de Diseño/Guía Rápida de Patrones de Diseño para Proyectos Reales.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Guía Rápida de Patrones de Diseño para Proyectos Reales"
+            }
+          },
+          {
+            "id": "453e914b20908a3b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Estructuras de datos/Guía Rápida de Estructuras de Datos para Proyectos Reales.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Guía Rápida de Estructuras de Datos para Proyectos Reales"
+            }
+          },
+          {
+            "id": "54f6162d08c2daf0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Estructuras de datos/1.- Array - Lista.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "1.- Array - Lista"
+            }
+          },
+          {
+            "id": "060b59a88407c3dd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Estructuras de datos/2.- Linked List - Lista Enlazada.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2.- Linked List - Lista Enlazada"
+            }
+          },
+          {
+            "id": "1f9b98452d6481fb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Estructuras de datos/Sin título 2.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Sin título 2"
+            }
+          },
+          {
+            "id": "9f85e8befb018469",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Estructuras de datos/Sin título 3.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Sin título 3"
+            }
+          },
+          {
+            "id": "5818edb1dc30c666",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Estructuras de datos/Sin título 4.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Sin título 4"
+            }
+          },
+          {
+            "id": "a6c4a111f4158217",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Estructuras de datos/2.- Linked List - Lista Enlazada.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2.- Linked List - Lista Enlazada"
+            }
+          }
+        ],
+        "currentTab": 8
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ff51eae2133ba92a",
+    "type": "split",
+    "children": [
+      {
+        "id": "664af5bb0164bfa8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "faf4b9791f19872f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "236e2f40b385b059",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "7e6d678814064ff5",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 438.5
+  },
+  "right": {
+    "id": "da10f137bd2541a3",
+    "type": "split",
+    "children": [
+      {
+        "id": "0f0e300d85db1f88",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6ddcf17435138af9",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Javascript/Introducción.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Introducción"
+            }
+          },
+          {
+            "id": "ee4dbb07ba5b0c01",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Javascript/Introducción.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Introducción"
+            }
+          },
+          {
+            "id": "2d0b310f2a094a60",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "e6a05c6cd28fd369",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Javascript/Introducción.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Introducción"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Crear nueva base": false,
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false
+    }
+  },
+  "active": "a6c4a111f4158217",
+  "lastOpenFiles": [
+    "Estructuras de datos/Guía Rápida de Estructuras de Datos para Proyectos Reales.md",
+    "Estructuras de datos/1.- Array - Lista.md",
+    "Estructuras de datos/Sin título 5.md",
+    "Estructuras de datos/Sin título 4.md",
+    "Estructuras de datos/Sin título 3.md",
+    "Estructuras de datos/Sin título 2.md",
+    "Estructuras de datos/2.- Linked List - Lista Enlazada.md",
+    "Estructuras de datos/Resumen.md",
+    "SOLID/Guía Rápida de Principios SOLID para Proyectos Reales.md",
+    "Patrones de Diseño/Guía Rápida de Patrones de Diseño para Proyectos Reales.md",
+    "SOLID",
+    "Patrones de Diseño",
+    "Estructuras de datos",
+    "2026-05-09.md",
+    "React/0. Introducción.md",
+    "React/4. Proyecto 3 - Calculadora de Calorías.md",
+    "React/3. Proyecto 2 - Calculadora de Propinas.md",
+    "React/2. Proyecto 1 - Carrito de compras GuitarLA.md",
+    "React/1. JavaScript para React.md",
+    "React/9. Proyecto 5 - Administrador de pacientes.md",
+    "React/7. Proyecto 4 - Control de gastos.md",
+    "React/8. Calculadora de Calorías - ContextAPI.md",
+    "React/6. Calculadora de Propinas - useReducer.md",
+    "React/5. GuitarLA - useReducer.md",
+    "Sin título.canvas",
+    "2025-07-02.md",
+    "Javascript/Introducción.md",
+    "Javascript/Índice.md",
+    "Javascript/Sintaxis Básica de JavaScript.md",
+    "React",
+    "Untitled.md",
+    "Javascript"
+  ]
+}
