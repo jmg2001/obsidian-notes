@@ -1,7 +1,154 @@
 
 ---
 
-# [[1.- Array - Lista]]
+# 1.- Array - Lista
+
+## Idea Mental
+
+Una fila de cajones consecutivos en memoria.
+
+```
+carros = ["Subaru", "Toyota", "Honda"]
+```
+
+---
+## Características
+
+| Operación         | Complejidad     |
+| ----------------- | --------------- |
+| Acceso por índice | O(1)            |
+| Insertar al final | O(1) amortizado |
+| Insertar en medio | O(n)            |
+| Buscar            | O(n)            |
+
+---
+## Cuándo usarlo
+
+✅ Cuando necesitas acceder rápido por índice.
+
+✅ Cuando lees MUCHAS veces y modificas poco.
+
+✅ Cuando el orden importa.
+
+---
+
+## Casos reales
+
+### Señales industriales
+
+```
+temperaturas[500]
+```
+
+Leer una muestra específica instantáneamente.
+
+---
+### Imágenes
+
+Cada pixel se almacena en arrays.
+
+```
+imagen[y][x]
+```
+
+---
+### Buffers de adquisición
+
+Muy común en:
+
+- PLCs
+- SCADA
+- cámaras industriales
+- adquisición DAQ
+
+---
+### Series de tiempo
+
+```
+presiones[1200]
+```
+
+---
+
+## Cuándo NO usarlo
+
+❌ Si insertas/elimininas constantemente en medio.
+
+❌ Si el tamaño cambia muchísimo.
+
+---
+
+## Ejemplo mental rápido
+
+> “Quiero acceder rápido por posición.”
+
+
+---
+
+# 2.- Linked List - Lista Enlazada
+
+## Idea Mental
+
+Una cadena de nodos conectados.
+
+```
+[10] -> [20] -> [30]
+```
+
+Cada nodo sabe quién sigue.
+
+---
+## Características
+
+|Operación|Complejidad|
+|---|---|
+|Acceso aleatorio|O(n)|
+|Insertar inicio|O(1)|
+|Insertar medio|O(1)|
+|Buscar|O(n)|
+
+---
+## Cuándo usarlo
+
+✅ Cuando insertas y eliminas MUCHÍSIMO.
+
+✅ Cuando el tamaño cambia constantemente.
+
+---
+## Casos reales
+
+### Sistemas embebidos
+
+Administración de memoria dinámica.
+
+---
+### Playlists
+
+Agregar/quitar canciones rápido.
+
+---
+### Historial de navegación
+
+Moverte adelante/atrás.
+
+---
+### Sistemas de tareas
+
+Schedulers internos.
+
+---
+## Cuándo NO usarlo
+
+❌ Cuando necesitas acceso rápido por índice.
+
+❌ Cuando haces muchas búsquedas.
+
+---
+## Ejemplo mental rápido
+
+> “Necesito insertar/eliminar rápido.”
+
+---
 
 # 3.- Stack / Pila
 
@@ -78,9 +225,6 @@ Paréntesis balanceados.
 > “Lo último agregado es lo primero que necesito.”
 
 ---
-
----
-
 # 4.- Queue / Cola
 
 ## FIFO
